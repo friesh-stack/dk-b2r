@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dk-b2r.dk/sitemap.xml

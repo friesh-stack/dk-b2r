@@ -1,2 +1,2 @@
-# dk-b2r
-Gästeportal dk-b2r.dk
+# literatur-news
+Literatur New aus allen Ländern
